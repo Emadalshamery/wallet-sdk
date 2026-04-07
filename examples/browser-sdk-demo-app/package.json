@@ -17,6 +17,6 @@
   },
   "devDependencies": {
     "concurrently": "^9.1.2",
-    "vite": "^6.3.5"
+    "vite": "^6.4.2"
   }
 }
